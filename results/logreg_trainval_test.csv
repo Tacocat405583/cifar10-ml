@@ -1,0 +1,2 @@
+model,params,train_acc,test_acc
+logreg_trainval,"{""alpha"": 1.0, ""pca"": 100}",0.4053,0.3997
