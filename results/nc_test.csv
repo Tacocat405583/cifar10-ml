@@ -1,0 +1,2 @@
+model,params,train_acc,test_acc
+nc,"{""metric"": ""manhattan"", ""pca"": 1000}",0.2943,0.2904
