@@ -238,5 +238,3 @@ __pycache__/
 # Saved models
 *.pkl
 
-# Report versions with student IDs (repo is public; submit these via Gradescope only)
-report/report_v[3-9].*
