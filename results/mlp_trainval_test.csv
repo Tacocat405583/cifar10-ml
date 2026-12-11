@@ -1,2 +1,3 @@
 model,params,train_acc,test_acc
 mlp_trainval,"{""alpha"": 0.01, ""hidden"": [1024, 512]}",0.7593,0.5252
+mlp_trainval,"{""alpha"": 0.01, ""hidden"": [1024, 512]}",0.7017,0.5277

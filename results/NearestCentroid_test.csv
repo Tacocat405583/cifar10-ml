@@ -1,0 +1,2 @@
+model,params,train_acc,test_acc
+NearestCentroid,"{""metric"": ""euclidean"", ""num_features"": 10}",0.2576,0.2582
